@@ -1,4 +1,4 @@
-# Deploying NutriAI to Vercel
+# Deploying ChopWise to Vercel
 
 The app lives in a subdirectory of this repo, so the Vercel project must be configured to use that as its root.
 
@@ -26,7 +26,7 @@ The app lives in a subdirectory of this repo, so the Vercel project must be conf
 
 ## After deploy
 
-- Get the production URL (e.g. `https://nutri-ai.vercel.app`).
+- Get the production URL (e.g. `https://chopwise.vercel.app`).
 - In the Clerk dashboard → **Configure → Domains**, add that production URL as an allowed origin, otherwise sign-in popups will fail with a CORS error.
 - Visit `/api/health` — expect `{ status: "ok", model: "gemini-1.5-flash", echo: "OK", … }`.
 - Visit `/dashboard` and smoke-test each tab.

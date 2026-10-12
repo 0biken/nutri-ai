@@ -1,4 +1,4 @@
-# NutriAI — Data Models
+# ChopWise — Data Models
 
 All models are written as TypeScript interfaces. Works for both TypeScript and plain JS projects. These are the canonical schemas — every component and API route must conform to these shapes.
 
@@ -412,12 +412,12 @@ interface ChatMessage {
 For the hackathon, all persistence is localStorage. Use these exact keys.
 
 ```
-nutriai_user_profile      → UserProfile (JSON)
-nutriai_meal_plans        → MealPlan[]  (JSON, latest 4 plans)
-nutriai_meal_logs         → Record<string, MealLog>  (keyed by 'YYYY-MM-DD')
-nutriai_chat_session      → ChatSession (JSON, current session)
-nutriai_food_db           → FoodItem[]  (JSON, seeded on first load)
-nutriai_onboarded         → 'true' | undefined  (gate for onboarding flow)
+chopwise_user_profile      → UserProfile (JSON)
+chopwise_meal_plans        → MealPlan[]  (JSON, latest 4 plans)
+chopwise_meal_logs         → Record<string, MealLog>  (keyed by 'YYYY-MM-DD')
+chopwise_chat_session      → ChatSession (JSON, current session)
+chopwise_food_db           → FoodItem[]  (JSON, seeded on first load)
+chopwise_onboarded         → 'true' | undefined  (gate for onboarding flow)
 ```
 
 ---

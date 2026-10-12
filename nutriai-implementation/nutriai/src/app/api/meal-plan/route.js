@@ -82,7 +82,7 @@ function buildClinicalRules(conditions = []) {
 
 function buildPrompt(profile, foods, clinicalRules) {
   return `
-You are NutriAI's meal planning engine for Nigerian users.
+You are ChopWise's meal planning engine for Nigerian users.
 Generate a 7-day meal plan that strictly follows all rules.
 
 == USER PROFILE ==

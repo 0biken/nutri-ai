@@ -14,7 +14,7 @@ export default async function DashboardPage() {
         <div className="nav-inner">
           <Link href="/" className="logo">
             <span className="logo-mark">N</span>
-            <span>NutriAI</span>
+            <span>ChopWise</span>
           </Link>
           <div className="nav-actions">
             <UserButton afterSignOutUrl="/" />
@@ -25,7 +25,7 @@ export default async function DashboardPage() {
       <div className="dash-wrap">
         <h1 style={{ fontSize: 32, fontWeight: 800 }}>Welcome, {name}.</h1>
         <p style={{ color: "var(--muted)", marginTop: 8 }}>
-          Try the four NutriAI features below. Add <code>GEMINI_API_KEY</code> to <code>.env.local</code> to enable real responses.
+          Try the four ChopWise features below. Add <code>GEMINI_API_KEY</code> to <code>.env.local</code> to enable real responses.
         </p>
         <Dashboard defaultName={name} />
       </div>

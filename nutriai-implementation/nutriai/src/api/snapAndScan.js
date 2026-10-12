@@ -28,7 +28,7 @@ export async function fileToBase64(file) {
 }
 
 /**
- * Main client call — takes a File object, returns NutriAI scan result.
+ * Main client call — takes a File object, returns ChopWise scan result.
  * @param {File} imageFile
  * @param {{ userId: string, conditions: string[], cyclePhase?: string }} userCtx
  * @returns {Promise<ScanResult>}
@@ -70,7 +70,7 @@ function buildScanPrompt(userContext) {
     : "";
 
   return \`
-You are the food recognition engine for NutriAI, a Nigerian nutrition platform.
+You are the food recognition engine for ChopWise, a Nigerian nutrition platform.
 Analyze the food image and identify the Nigerian dish(es) present.
 
 CRITICAL RULES:

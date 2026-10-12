@@ -176,7 +176,7 @@ export async function POST(request) {
     model: "gemini-1.5-flash",  // Flash is fast enough here — simpler reasoning
     tools: SUBSTITUTE_TOOLS,
     systemInstruction: \`
-You are the Smart Substitutes engine for NutriAI.
+You are the Smart Substitutes engine for ChopWise.
 A user needs to replace a food in their meal plan.
 
 Current meal they're replacing from: \${JSON.stringify(currentMeal)}

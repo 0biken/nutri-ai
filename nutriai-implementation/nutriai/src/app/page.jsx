@@ -9,7 +9,7 @@ export default function HomePage() {
         <div className="nav-inner">
           <Link href="/" className="logo">
             <span className="logo-mark">N</span>
-            <span>NutriAI</span>
+            <span>ChopWise</span>
           </Link>
           <div className="nav-actions">
             <SignedOut>
@@ -33,14 +33,14 @@ export default function HomePage() {
           Your body deserves better than a <span className="accent">kale salad.</span>
         </h1>
         <p>
-          NutriAI is Nigeria's first clinically intelligent nutrition platform — built around the food you actually eat.
+          ChopWise is Nigeria's first clinically intelligent nutrition platform — built around the food you actually eat.
           Snap your meals, get a weekly plan tuned to your conditions and budget, and chat with an AI nutritionist in your language.
         </p>
       </header>
 
       <section className="section">
         <div className="container">
-          <h2>Four ways NutriAI helps</h2>
+          <h2>Four ways ChopWise helps</h2>
           <p className="sub">Vision, planning, conversation, and substitution — all grounded in Nigerian foods.</p>
           <div className="feature-grid">
             <div className="feature-card">
@@ -67,7 +67,7 @@ export default function HomePage() {
         <h2>
           Built for Nigerian bodies. <span className="accent">Priced for Nigerian budgets.</span>
         </h2>
-        <p>Subscribe to the NutriAI newsletter for product updates, food intelligence, and early access invites.</p>
+        <p>Subscribe to the ChopWise newsletter for product updates, food intelligence, and early access invites.</p>
         <NewsletterForm />
         <p className="newsletter-note">No spam. Unsubscribe any time.</p>
       </section>

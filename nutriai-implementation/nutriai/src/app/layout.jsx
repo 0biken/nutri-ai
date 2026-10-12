@@ -2,7 +2,7 @@ import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
 
 export const metadata = {
-  title: "NutriAI — Nigerian nutrition intelligence",
+  title: "ChopWise — Nigerian nutrition intelligence",
   description: "Clinically intelligent meal planning built around the foods Nigerians actually eat.",
 };
 

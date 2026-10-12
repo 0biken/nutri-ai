@@ -13,7 +13,7 @@ function buildScanPrompt(userContext = {}) {
     ? `User is in the ${userContext.cyclePhase} phase of their menstrual cycle. Note relevant impacts.`
     : "";
   return `
-You are the food recognition engine for NutriAI, a Nigerian nutrition platform.
+You are the food recognition engine for ChopWise, a Nigerian nutrition platform.
 Identify the Nigerian dish(es) in the image using Nigerian English names (e.g. "Egusi soup", "Jollof rice", not "vegetable stew").
 Differentiate buka-style vs home-cooked portions. If confidence < 60%, return confidence: "low".
 
