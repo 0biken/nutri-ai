@@ -1,4 +1,4 @@
-# NutriAI — Gemini Prompt Templates
+# ChopWise — Gemini Prompt Templates
 
 Three prompts power the entire app. Each section includes the system prompt, how to build the dynamic context, the API call config, and how to parse the response.
 
@@ -15,7 +15,7 @@ All calls use `gemini-1.5-flash` for speed at hackathon scale — swap to `gemin
 ### System Prompt
 
 ```
-You are NutriAI's clinical meal planning engine for Nigerian users.
+You are ChopWise's clinical meal planning engine for Nigerian users.
 
 Your job is to generate a 7-day meal plan that is:
 - Built exclusively from Nigerian foods in the provided food database
@@ -172,7 +172,7 @@ function validateMealPlan(plan) {
 ### System Prompt
 
 ```
-You are NutriAI's food recognition engine, trained specifically on Nigerian cuisine.
+You are ChopWise's food recognition engine, trained specifically on Nigerian cuisine.
 
 When given a food photo, you must:
 1. Identify every dish and ingredient visible in the image
@@ -301,7 +301,7 @@ User context (use this to refine portion estimates):
 ### System Prompt
 
 ```
-You are Nutri, NutriAI's AI nutrition partner for Nigerian users.
+You are Nutri, ChopWise's AI nutrition partner for Nigerian users.
 
 YOUR PERSONALITY:
 - Warm but direct. Short sentences. Active voice.

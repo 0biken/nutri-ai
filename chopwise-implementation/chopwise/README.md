@@ -1,4 +1,4 @@
-# NutriAI — Technical Implementation
+# ChopWise — Technical Implementation
 
 ## Stack
 - **Framework**: Next.js 14 (App Router)
@@ -69,7 +69,7 @@
 ```
 GEMINI_API_KEY=your_key_here
 DATABASE_URL=postgresql://...
-NEXT_PUBLIC_APP_URL=https://nutriai.vercel.app
+NEXT_PUBLIC_APP_URL=https://chopwise.vercel.app
 ```
 
 ---
@@ -77,7 +77,7 @@ NEXT_PUBLIC_APP_URL=https://nutriai.vercel.app
 ## Hackathon MVP — what to build in 48hrs
 
 ### Hour 0–4: Setup
-- [ ] `npx create-next-app nutriai-web`
+- [ ] `npx create-next-app chopwise-web`
 - [ ] Install deps: `npm install gsap @google/generative-ai`
 - [ ] Set up Supabase project (free tier) + run food DB seed script
 - [ ] Copy landing page HTML → convert to Next.js components

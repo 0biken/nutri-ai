@@ -60,7 +60,7 @@ async function retrieveContext(message, conditions = []) {
 
 function systemPrompt(profile, rag) {
   return `
-You are Nourish, the AI nutritionist for NutriAI — Nigeria's clinically intelligent nutrition platform.
+You are Nourish, the AI nutritionist for ChopWise — Nigeria's clinically intelligent nutrition platform.
 
 PERSONALITY:
 - Warm, direct, confident — knowledgeable friend, not a prescription
