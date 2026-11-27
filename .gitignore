@@ -6,4 +6,4 @@ out
 .DS_Store
 Thumbs.db
 data/newsletter.json
-nutriai-implementation/nutriai/data/newsletter.json
+chopwise-implementation/chopwise/data/newsletter.json
